@@ -52,6 +52,7 @@ export default {
     name: 'Wallet Name',
     currency: 'Currency',
     initBalance: 'Initial Balance',
+    desc:"A Wallet can be your Bank account or credit card or Cash."
   },
   currencyList: {
     select: 'Select Currency',

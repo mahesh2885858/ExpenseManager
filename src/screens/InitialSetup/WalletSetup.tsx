@@ -108,10 +108,14 @@ const WalletSetup = () => {
       <View style={[styles.walletIconBox]}>
         <Icon source={'wallet'} size={96} />
       </View>
-
-      <AppText.SemiBold style={[styles.createFirstText]}>
-        {t('walletSetup.createFirst')}
-      </AppText.SemiBold>
+      <View>
+        <AppText.SemiBold style={[styles.createFirstText]}>
+          {t('walletSetup.createFirst')}
+        </AppText.SemiBold>
+        <AppText.ExtraLight style={[styles.walletDesc]}>
+          {t('walletSetup.desc')}
+        </AppText.ExtraLight>
+      </View>
 
       <View style={[{ gap: spacing.md }]}>
         {/*wallet name starts*/}
@@ -256,6 +260,10 @@ const createStyles = (colors: AppTheme['colors'], insets: EdgeInsets) =>
     createFirstText: {
       color: colors.onSurface,
       fontSize: textSize.xxl,
+      textAlign: 'center',
+    },
+    walletDesc: {
+      color: colors.onSurfaceVariant,
       textAlign: 'center',
       marginBottom: spacing.xxl,
     },
